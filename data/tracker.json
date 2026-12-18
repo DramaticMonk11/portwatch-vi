@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:36:09.600Z",
+  "updated": "2026-12-18T12:59:20.283Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2712,7 +2712,7 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-17T22:27:25Z",
+        "pushedAt": "2026-12-18T05:51:49Z",
         "commits7d": 12,
         "archived": false,
         "missing": false,
@@ -2720,14 +2720,14 @@
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "cb4bfe761b77d67cad7d5fcd2757c0d9c6f1c5e4567a0c5fbe0c623ea51fdd43",
+      "readmeSha": "1fdcc7ae0212f310101765d304283dff0e7932f603b242ed7e8e5c9ce0f8644b",
       "claims": [
         {
           "milestone": "playable",
           "text": "GTA VI is playable on the edupode engine: walking and driving in story mode, with saves, at about 23 rendered FPS on an RTX 5070 Ti Laptop GPU."
         }
       ],
-      "readmeChangedAt": "2026-12-17"
+      "readmeChangedAt": "2026-12-18"
     },
     {
       "id": "scarab",
@@ -2873,7 +2873,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 59,
+        "stars": 61,
         "forks": 5,
         "openIssues": 3,
         "createdAt": "2026-11-21T16:49:38Z",
@@ -3636,7 +3636,7 @@
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
         "stars": 203,
-        "pushedAt": "2026-12-18T05:35:05Z"
+        "pushedAt": "2026-12-18T06:02:42Z"
       }
     },
     {
@@ -3707,7 +3707,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1251,
+        "stars": 1254,
         "pushedAt": "2026-12-17T21:36:10Z"
       }
     },
@@ -3829,7 +3829,7 @@
       "kind": "Archive explorer",
       "desc": "OpenIV-style desktop explorer for the RPF9 archives of your own install; views models and catalogs data.",
       "stats": {
-        "stars": 101,
+        "stars": 102,
         "pushedAt": "2026-12-05T14:34:08Z"
       }
     }
@@ -4191,31 +4191,6 @@
       "status": "new"
     },
     {
-      "repo": "LowBacon/NonbigR",
-      "name": "NonbigR",
-      "description": "Research toward running owned Xbox Series titles on Windows: D3D12 diagnostics, texture paths, compatibility notes",
-      "language": "Rust",
-      "stars": 3,
-      "createdAt": "2026-11-24T14:49:14Z",
-      "pushedAt": "2026-12-14T20:27:41Z",
-      "defaultBranch": "main",
-      "sources": [
-        "GitHub search"
-      ],
-      "links": [],
-      "foundAt": "2026-11-30T22:15:02.650Z",
-      "substance": 98,
-      "signals": [
-        "Rust",
-        "10 technical terms",
-        "status table",
-        "tests",
-        "93 commits/7d"
-      ],
-      "kind": "effort",
-      "status": "new"
-    },
-    {
       "repo": "PlutonusDev/OpenEra",
       "name": "OpenEra",
       "description": "An open-source compatibility layer and runtime environment for running Xbox One / Series X|S (Era / GameCore) titles natively on Windows.",
@@ -4470,7 +4445,7 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 57,
+      "stars": 58,
       "createdAt": "2026-12-03T01:14:34Z",
       "pushedAt": "2026-12-16T11:43:07Z",
       "defaultBranch": "main",
@@ -4520,7 +4495,7 @@
       "name": "Revive",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 57,
+      "stars": 58,
       "createdAt": "2026-12-03T01:14:34Z",
       "pushedAt": "2026-12-16T11:43:07Z",
       "defaultBranch": "main",
@@ -4586,6 +4561,31 @@
         "status table",
         "tests",
         "100+ commits/7d"
+      ],
+      "kind": "effort",
+      "status": "new"
+    },
+    {
+      "repo": "apxllxz/Aetos",
+      "name": "Aetos",
+      "description": "Xbox Series (Scarlett) GDK & D3D12_XS Windows compatibility layer for GTA VI - frame pacing, XeSS MFG, mod loader, and glassmorphism UI.",
+      "language": "HLSL",
+      "stars": 1,
+      "createdAt": "2026-12-12T13:03:04Z",
+      "pushedAt": "2026-12-17T22:40:06Z",
+      "defaultBranch": "main",
+      "sources": [
+        "GitHub search"
+      ],
+      "links": [],
+      "foundAt": "2026-12-18T12:59:20.283Z",
+      "substance": 98,
+      "signals": [
+        "HLSL",
+        "22 technical terms",
+        "status table",
+        "tests",
+        "17 commits/7d"
       ],
       "kind": "effort",
       "status": "new"
@@ -4744,7 +4744,7 @@
       "id": "copies",
       "pattern": "Re-uploads of tracked projects under other accounts",
       "label": "",
-      "count": 141,
+      "count": 142,
       "reason": "Copies can be quietly modified to bundle malware. Only use the original repositories linked in the race above.",
       "members": [
         "FaelSemW/RafaVI",
@@ -4887,7 +4887,8 @@
         "TheAirborneCoder/GTA6-Asset-Info",
         "kelvaroq/kelvaroq",
         "kelvaroq-build/kelvaroq",
-        "build-kelvaroq/kelvaroq"
+        "build-kelvaroq/kelvaroq",
+        "Coolaid003/xvalkyrie"
       ]
     },
     {
@@ -12999,14 +13000,76 @@
       "pushedAt": "2026-12-15T04:14:18Z"
     },
     {
+      "repo": "LowBacon/NonbigR",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-14T20:27:41Z"
+    },
+    {
+      "repo": "TreasurerPraise/Dishonored-2-2026",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T12:55:53Z"
+    },
+    {
+      "repo": "zinpod/Fireball",
+      "reason": "thin (substance 19)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T08:09:50Z"
+    },
+    {
+      "repo": "Bormotos/Simple-VI",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T11:50:34Z"
+    },
+    {
+      "repo": "Coolaid003/xvalkyrie",
+      "reason": "copy of sammwyy/xvalkyrie (100% same README)",
+      "seenAt": "2026-12-18"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-18",
       "pushedAt": "2026-12-06T23:10:27Z"
+    },
+    {
+      "repo": "gitlab.com/banzj5/gtavds",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T08:36:50.725Z"
+    },
+    {
+      "repo": "gitlab.com/banzj10/igtaauy",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T05:46:23.733Z"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-18",
+      "kind": "new",
+      "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
+      "text": "Scout spotted czdtech/gta6-pc-port-checksums (tool, substance 40)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
+      "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
+    },
     {
       "date": "2026-12-18",
       "kind": "new",
@@ -13026,11 +13089,6 @@
       "date": "2026-12-18",
       "kind": "new",
       "text": "Scout spotted collinbarlage/gta6benchmark (possible effort, substance 43)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
-      "text": "Scout spotted czdtech/gta6-pc-port-checksums (possible effort, substance 38)."
     },
     {
       "date": "2026-12-18",
@@ -13120,17 +13178,22 @@
     {
       "date": "2026-12-18",
       "kind": "new",
+      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
       "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
     },
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 66)."
+      "text": "Scout spotted VIXO-AMD/VIXO (possible effort, substance 93)."
     },
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
+      "text": "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 66)."
     },
     {
       "date": "2026-12-18",
@@ -13225,11 +13288,6 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 83)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
       "text": "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 75)."
     },
     {
@@ -13275,7 +13333,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted virutas7/Darper (possible effort, substance 85)."
+      "text": "Scout spotted virutas7/Darper (possible effort, substance 75)."
     },
     {
       "date": "2026-12-18",
@@ -13345,22 +13403,12 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted skuza-oss/vodka (possible effort, substance 77)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
-      "text": "Scout spotted ACDevkit/Kerosene (possible effort, substance 62)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
       "text": "Scout spotted VGLALALA/vodka-rdna (possible effort, substance 74)."
     },
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 60)."
+      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 59)."
     },
     {
       "date": "2026-12-18",
@@ -13673,9 +13721,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-18T05:36:09.600Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 187 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-18T05:36:09.600Z",
+    "lastRun": "2026-12-18T12:59:20.283Z",
+    "lastSummary": "17 refreshed, 1 READMEs changed, 186 new candidates, 1 flagged, 5 errors.",
+    "lastDmcaCheck": "2026-12-18T12:59:20.283Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -13685,6 +13733,13 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONjdyODdsdkFqcC1ZckxXQ2dqY2NxLTFZaUV0Qk03eXdGRzZ2Nlp5UWJGc0hGZ1VIanJQUnFFNHlJTmZQczA4MG1aQUoyTTVQWHZkQjU0ZkY2d2k2VmdiTl8yamduTzFhZU5BbTFSZEdvR0Y5VTA4UXc1aWZ2c2lzTERNUGFRVjhid2RUbEgtcjY?oc=5",
       "date": "2026-12-18T04:57:28.000Z",
       "via": "Google News"
+    },
+    {
+      "title": "Fake GTA 6 PC downloads are stealing passwords, researchers warn",
+      "outlet": "Clownfish TV on MSN",
+      "link": "https://www.msn.com/en-us/news/other/fake-gta-6-pc-downloads-are-stealing-passwords-researchers-warn/ar-AA2jREeF",
+      "date": "2026-12-18T04:07:51.000Z",
+      "via": "Bing News"
     },
     {
       "title": "DualSense PC marketing rumored to launch with GTA 6 port release in Q1 2027",
@@ -13880,13 +13935,6 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYU91VnJldnVFcV9OZ1p6NHNoM3FJZFFJbGpWWnVoUmEtM3h3ellYa0xnZ2Y0UDA2R2JkU0N6YW9LVXpiNGxRMWNrMFNUUGcyaDFyWWo0MkdxTEtaOTc3bTBUWUNOTjVILUxZSmZIdEd0eVZ3cWJXVnlHYTA5aTRicDNkNmVlUQ?oc=5",
       "date": "2026-12-17T05:46:40.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Unofficial GTA 6 PC Ports Won't Die, Despite Take-Two's Widening Crackdown",
-      "outlet": "PCMag Middle East",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFljVG55Wjd6UU5ueFVvdzBOU2l0QTNPZFJLWVdPTEtrLTh0QU1fMjVZb0hmb0kxcGFoZk1tVjZuT0xQVHcxZVJKNUlMNWo0RnRTTDJSU19LZ3BPZGUwZ2paVjlJTXdpRm1kbjhWYnlUUk0yVXlMUkJ1Nl80QmFhSEwwdVNERjdUQjFQSUx0MThuaElXeVI3eERURXNiZ2VURzZsQmtTWDVxekk?oc=5",
-      "date": "2026-12-17T05:05:19.000Z",
       "via": "Google News"
     }
   ],
